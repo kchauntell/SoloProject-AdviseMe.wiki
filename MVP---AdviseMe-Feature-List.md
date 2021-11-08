@@ -6,4 +6,5 @@ AdviseMe, an Evernote Clone, gives a fun twist to tracking life. With AdviseMe a
 2. Hosting on Heroku
 3. Note Books
 4. Notes 
-5.**Bonus** Advice Feedback
+5. Bonus
+
